@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.1
+
+- Version mirrored automatically from UC Virtual Remote 0.18.1.
+
 ## 0.18.0
 
 - Version mirrored automatically from UC Virtual Remote 0.18.0.
